@@ -1,0 +1,8 @@
+{
+  "accuracy": 1.0,
+  "f1_weighted": 1.0,
+  "avg_confidence": 0.9263415818954688,
+  "best_params": "C=0.1, max_features=None, ngram=(1,1), sublinear_tf=True, min_df=1, max_df=0.9",
+  "n_train": 559,
+  "n_test": 140
+}

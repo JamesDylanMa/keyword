@@ -12,14 +12,11 @@ venv/
 .venv/
 env/
 
-# Models (too large for git - train locally)
+# Models (transformer checkpoints - too large for git)
 keyword_expansion_system/models/transformer_model/
 keyword_expansion_system/models/transformer_model_v2/
 keyword_expansion_system/models/transformer_tuned/
 keyword_expansion_system/models/sklearn_model/
-keyword_expansion_system/models/*.pkl
-keyword_expansion_system/models/*.json
-keyword_expansion_system/models/v*/
 
 # Offline install wheels (download locally)
 keyword_expansion_system/offline_install/wheels/

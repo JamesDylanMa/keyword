@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-03-12 23:02:19",
+  "data_path": "data/sample_tika_cp949.csv",
+  "n_documents": 30,
+  "n_categories": 3,
+  "sklearn": {
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "confidence": 0.6968096351571558,
+    "model_path": "/sessions/beautiful-jolly-planck/mnt/keyword/keyword_expansion_system/models/sklearn_model.pkl"
+  }
+}

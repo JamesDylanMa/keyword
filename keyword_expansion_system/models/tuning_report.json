@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-03-12 21:43:33",
+  "data_v2_size": 699,
+  "test_size": 100,
+  "before": {
+    "sklearn_accuracy": 1.0,
+    "sklearn_cv": 0.976,
+    "transformer_accuracy": 0.6471,
+    "hybrid_accuracy": 0.62,
+    "data_size": 170
+  },
+  "after": {
+    "sklearn_accuracy": 1.0,
+    "sklearn_avg_confidence": 0.9278860997274715,
+    "transformer_accuracy": 1.0,
+    "transformer_avg_confidence": 0.8650752222537994,
+    "hybrid_accuracy": 0.79,
+    "hybrid_avg_time_ms": 0.9158062934875488,
+    "hybrid_stage_dist": {
+      "B_LOW": 28,
+      "B": 72
+    },
+    "data_size": 699
+  },
+  "tuning_params": {
+    "sklearn": {
+      "C": 0.1,
+      "max_features": null,
+      "ngram": "(1,1)",
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "transformer": {
+      "lr": 8e-05,
+      "epochs": 20,
+      "batch_size": 16,
+      "max_length": 128,
+      "weight_decay": 0.05,
+      "label_smoothing": 0.1,
+      "scheduler": "cosine",
+      "warmup_steps": 20,
+      "layernorm_fix": true
+    },
+    "data_augmentation": {
+      "strategies": 6,
+      "target_per_cat": 60,
+      "total_docs": 699
+    }
+  }
+}

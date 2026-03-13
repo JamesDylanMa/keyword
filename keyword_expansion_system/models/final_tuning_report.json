@@ -1,0 +1,16 @@
+{
+  "final_results": {
+    "sklearn_accuracy": 1.0,
+    "transformer_accuracy": 1.0,
+    "hybrid_accuracy": 1.0,
+    "hybrid_stage_dist": {
+      "STAGE_C_AGREE": 37,
+      "STAGE_B": 41,
+      "STAGE_A": 22
+    }
+  },
+  "improvements": {
+    "transformer": "+35.29% (64.71% -> 100%)",
+    "hybrid": "+38.0% (62% -> 100%)"
+  }
+}
