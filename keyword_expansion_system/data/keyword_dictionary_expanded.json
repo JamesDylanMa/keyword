@@ -1,0 +1,5549 @@
+{
+  "version": "1.0.0",
+  "saved_at": "2026-03-12T16:38:47.212285",
+  "last_expansion": "2026-03-12T16:38:47.200139",
+  "dictionary": {
+    "DESIGN.ARCH_DWG": {
+      "평면도": {
+        "word": "평면도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132051",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "입면도": {
+        "word": "입면도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132069",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "단면도": {
+        "word": "단면도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132075",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "건축도면": {
+        "word": "건축도면",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132079",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배치도": {
+        "word": "배치도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132083",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "상세도": {
+        "word": "상세도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132087",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "천장도": {
+        "word": "천장도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132091",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "창호도": {
+        "word": "창호도",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132094",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "층고": {
+        "word": "층고",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132099",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "개구부": {
+        "word": "개구부",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132102",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "마감표": {
+        "word": "마감표",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132106",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "실명표": {
+        "word": "실명표",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132110",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "면적표": {
+        "word": "면적표",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132113",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "동선": {
+        "word": "동선",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132117",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "코어": {
+        "word": "코어",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132121",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "피난계단": {
+        "word": "피난계단",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132124",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "구조계산": {
+        "word": "구조계산",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132129",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배근": {
+        "word": "배근",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132132",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배관": {
+        "word": "배관",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132136",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "덕트": {
+        "word": "덕트",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132140",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "소방": {
+        "word": "소방",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132144",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "포함합니다": {
+        "word": "포함합니다",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187737",
+        "added_by": "system",
+        "confidence": 0.9798,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2029,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "배치": {
+        "word": "배치",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187753",
+        "added_by": "system",
+        "confidence": 0.9798,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2029,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "대지": {
+        "word": "대지",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187758",
+        "added_by": "system",
+        "confidence": 0.9544,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1873,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "표시합니다": {
+        "word": "표시합니다",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187762",
+        "added_by": "system",
+        "confidence": 0.8783,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1405,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "레벨": {
+        "word": "레벨",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187767",
+        "added_by": "system",
+        "confidence": 0.8783,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1405,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "입면도입니다": {
+        "word": "입면도입니다",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187771",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "주차구획": {
+        "word": "주차구획",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187775",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "건식패널": {
+        "word": "건식패널",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187779",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "a-501": {
+        "word": "a-501",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187783",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "입면": {
+        "word": "입면",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187787",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "주차장": {
+        "word": "주차장",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187791",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "패턴": {
+        "word": "패턴",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187795",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "분할": {
+        "word": "분할",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187799",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "규모이며": {
+        "word": "규모이며",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187803",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      },
+      "소방도면": {
+        "word": "소방도면",
+        "category": "DESIGN.ARCH_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.187812",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1249,
+          "pmi_score": 3.6346,
+          "specificity": 1.0
+        }
+      }
+    },
+    "DESIGN.STRUCT_DWG": {
+      "구조도면": {
+        "word": "구조도면",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132149",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배근도": {
+        "word": "배근도",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132153",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "철근상세": {
+        "word": "철근상세",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132157",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기초도면": {
+        "word": "기초도면",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132161",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "골조도": {
+        "word": "골조도",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132176",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "구조평면도": {
+        "word": "구조평면도",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132180",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "철근": {
+        "word": "철근",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132184",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "콘크리트": {
+        "word": "콘크리트",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132203",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "슬래브": {
+        "word": "슬래브",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132207",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기둥": {
+        "word": "기둥",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132210",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "벽체": {
+        "word": "벽체",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132214",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "보": {
+        "word": "보",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132218",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기초": {
+        "word": "기초",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132222",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "파일": {
+        "word": "파일",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132225",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "앵커": {
+        "word": "앵커",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132229",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "건축마감": {
+        "word": "건축마감",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132233",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "인테리어": {
+        "word": "인테리어",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132236",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "조경": {
+        "word": "조경",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132240",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "hd": {
+        "word": "hd",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.189268",
+        "added_by": "system",
+        "confidence": 0.9065,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.7023,
+          "pmi_score": 3.5275,
+          "specificity": 0.7907
+        }
+      },
+      "확보": {
+        "word": "확보",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.189278",
+        "added_by": "system",
+        "confidence": 0.7753,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2515,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      },
+      "양방향": {
+        "word": "양방향",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.189282",
+        "added_by": "system",
+        "confidence": 0.7097,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1198,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      },
+      "구조도입니다": {
+        "word": "구조도입니다",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.2,
+        "source": "expert_approved",
+        "added_at": "2026-03-12T16:38:47.200776",
+        "added_by": "김전문가(구조팀)",
+        "confidence": 0.6977,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0958,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      },
+      "수평철근": {
+        "word": "수평철근",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.2,
+        "source": "expert_approved",
+        "added_at": "2026-03-12T16:38:47.200784",
+        "added_by": "김전문가(구조팀)",
+        "confidence": 0.6977,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0958,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      },
+      "수직근": {
+        "word": "수직근",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.2,
+        "source": "expert_approved",
+        "added_at": "2026-03-12T16:38:47.200789",
+        "added_by": "김전문가(구조팀)",
+        "confidence": 0.6977,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0958,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      },
+      "외측": {
+        "word": "외측",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.2,
+        "source": "expert_approved",
+        "added_at": "2026-03-12T16:38:47.200794",
+        "added_by": "김전문가(구조팀)",
+        "confidence": 0.6977,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0958,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      },
+      "수평근": {
+        "word": "수평근",
+        "category": "DESIGN.STRUCT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.2,
+        "source": "expert_approved",
+        "added_at": "2026-03-12T16:38:47.200798",
+        "added_by": "김전문가(구조팀)",
+        "confidence": 0.6977,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0958,
+          "pmi_score": 3.8663,
+          "specificity": 1.0
+        }
+      }
+    },
+    "DESIGN.MEP_DWG": {
+      "기계도면": {
+        "word": "기계도면",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132244",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "전기도면": {
+        "word": "전기도면",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132248",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "소방도면": {
+        "word": "소방도면",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132251",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "설비도면": {
+        "word": "설비도면",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132255",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배관도": {
+        "word": "배관도",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132259",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "덕트도": {
+        "word": "덕트도",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132262",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공조": {
+        "word": "공조",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132266",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "환기": {
+        "word": "환기",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132269",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "급배수": {
+        "word": "급배수",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132273",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "수전": {
+        "word": "수전",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132276",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "분전반": {
+        "word": "분전반",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132280",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "감지기": {
+        "word": "감지기",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132283",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "스프링클러": {
+        "word": "스프링클러",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132291",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배선": {
+        "word": "배선",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132295",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "구조계산": {
+        "word": "구조계산",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132299",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "건축마감": {
+        "word": "건축마감",
+        "category": "DESIGN.MEP_DWG",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132302",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "DESIGN.DESIGN_CHANGE": {
+      "설계변경": {
+        "word": "설계변경",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132306",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "설변": {
+        "word": "설변",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132310",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "변경도면": {
+        "word": "변경도면",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132314",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "변경설계": {
+        "word": "변경설계",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132317",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "VE변경": {
+        "word": "VE변경",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132321",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "변경사유": {
+        "word": "변경사유",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132325",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "변경전": {
+        "word": "변경전",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132328",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "변경후": {
+        "word": "변경후",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132332",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "변경금액": {
+        "word": "변경금액",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132335",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "설계변경요청": {
+        "word": "설계변경요청",
+        "category": "DESIGN.DESIGN_CHANGE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132339",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "SPEC.GENERAL_SPEC": {
+      "일반시방서": {
+        "word": "일반시방서",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132343",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "표준시방서": {
+        "word": "표준시방서",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132347",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시방": {
+        "word": "시방",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132351",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시방기준": {
+        "word": "시방기준",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132468",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시공기준": {
+        "word": "시공기준",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132473",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "품질기준": {
+        "word": "품질기준",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132477",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "허용오차": {
+        "word": "허용오차",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132481",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "재료규격": {
+        "word": "재료규격",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132484",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시공방법": {
+        "word": "시공방법",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132488",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "적용범위": {
+        "word": "적용범위",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132491",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "계약": {
+        "word": "계약",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132495",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "금액": {
+        "word": "금액",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132530",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성": {
+        "word": "기성",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132543",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "적용한다": {
+        "word": "적용한다",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191326",
+        "added_by": "system",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2913,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "이상으로": {
+        "word": "이상으로",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191337",
+        "added_by": "system",
+        "confidence": 0.9816,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.276,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "시방서": {
+        "word": "시방서",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191341",
+        "added_by": "system",
+        "confidence": 0.9079,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2147,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "하고": {
+        "word": "하고",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191345",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "필릿용접의": {
+        "word": "필릿용접의",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191349",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "철골공사편": {
+        "word": "철골공사편",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191354",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "고장력볼트": {
+        "word": "고장력볼트",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191358",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "용접부의": {
+        "word": "용접부의",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191362",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "비파괴검사는": {
+        "word": "비파괴검사는",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191366",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "너트회전법을": {
+        "word": "너트회전법을",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191371",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "토크컨트롤법": {
+        "word": "토크컨트롤법",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191375",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "조임은": {
+        "word": "조임은",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191379",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "전체": {
+        "word": "전체",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191383",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "설계치": {
+        "word": "설계치",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191387",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      },
+      "표준": {
+        "word": "표준",
+        "category": "SPEC.GENERAL_SPEC",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.191391",
+        "added_by": "system",
+        "confidence": 0.8711,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.184,
+          "pmi_score": 3.9486,
+          "specificity": 1.0
+        }
+      }
+    },
+    "SPEC.SPECIAL_SPEC": {
+      "특별시방서": {
+        "word": "특별시방서",
+        "category": "SPEC.SPECIAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132548",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "특기시방서": {
+        "word": "특기시방서",
+        "category": "SPEC.SPECIAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132552",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "현장시방서": {
+        "word": "현장시방서",
+        "category": "SPEC.SPECIAL_SPEC",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132556",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "특별조건": {
+        "word": "특별조건",
+        "category": "SPEC.SPECIAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132560",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "현장조건": {
+        "word": "현장조건",
+        "category": "SPEC.SPECIAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132563",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "추가사항": {
+        "word": "추가사항",
+        "category": "SPEC.SPECIAL_SPEC",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132566",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "CONTRACT.MAIN_CONTRACT": {
+      "도급계약": {
+        "word": "도급계약",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132571",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공사계약": {
+        "word": "공사계약",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132574",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "계약서": {
+        "word": "계약서",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132578",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "수급인": {
+        "word": "수급인",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132581",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "도급인": {
+        "word": "도급인",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132585",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "계약금액": {
+        "word": "계약금액",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132588",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공사기간": {
+        "word": "공사기간",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132592",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "지체상금": {
+        "word": "지체상금",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132595",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "하자보수": {
+        "word": "하자보수",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132598",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "계약조건": {
+        "word": "계약조건",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132602",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공사범위": {
+        "word": "공사범위",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132605",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "하도급": {
+        "word": "하도급",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132609",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성": {
+        "word": "기성",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "negative",
+        "weight": -2.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132613",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "한다": {
+        "word": "한다",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192563",
+        "added_by": "system",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.5435,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "년으로": {
+        "word": "년으로",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192572",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "준공일로부터": {
+        "word": "준공일로부터",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192576",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "최대": {
+        "word": "최대",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192581",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "계약금액의": {
+        "word": "계약금액의",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192585",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "보증기간은": {
+        "word": "보증기간은",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192589",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "착공일로부터": {
+        "word": "착공일로부터",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192593",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "일당": {
+        "word": "일당",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192597",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "률은": {
+        "word": "률은",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192601",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "개월로": {
+        "word": "개월로",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192606",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "초과할": {
+        "word": "초과할",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192610",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "방수": {
+        "word": "방수",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192614",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "공사기간은": {
+        "word": "공사기간은",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192626",
+        "added_by": "system",
+        "confidence": 0.7521,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1585,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "건설": {
+        "word": "건설",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192630",
+        "added_by": "system",
+        "confidence": 0.7375,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1359,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      },
+      "제출하여야": {
+        "word": "제출하여야",
+        "category": "CONTRACT.MAIN_CONTRACT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.192634",
+        "added_by": "system",
+        "confidence": 0.7229,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1132,
+          "pmi_score": 3.759,
+          "specificity": 1.0
+        }
+      }
+    },
+    "CONTRACT.PAYMENT_CERT": {
+      "기성검사": {
+        "word": "기성검사",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132617",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성조서": {
+        "word": "기성조서",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132620",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성금": {
+        "word": "기성금",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132624",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "중간정산": {
+        "word": "중간정산",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132627",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성청구": {
+        "word": "기성청구",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132630",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성율": {
+        "word": "기성율",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132637",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "출래율": {
+        "word": "출래율",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132641",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성내역": {
+        "word": "기성내역",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132644",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기성금액": {
+        "word": "기성금액",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132648",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "금차": {
+        "word": "금차",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193162",
+        "added_by": "system",
+        "confidence": 0.8225,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.3,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "골조공사": {
+        "word": "골조공사",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193170",
+        "added_by": "system",
+        "confidence": 0.7819,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2294,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "누적": {
+        "word": "누적",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193175",
+        "added_by": "system",
+        "confidence": 0.7362,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.15,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "기성검사조서": {
+        "word": "기성검사조서",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193179",
+        "added_by": "system",
+        "confidence": 0.7362,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.15,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "기성기간": {
+        "word": "기성기간",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193183",
+        "added_by": "system",
+        "confidence": 0.7362,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.15,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "억원": {
+        "word": "억원",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193204",
+        "added_by": "system",
+        "confidence": 0.7332,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2587,
+          "pmi_score": 3.7697,
+          "specificity": 0.85
+        }
+      },
+      "산출": {
+        "word": "산출",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193208",
+        "added_by": "system",
+        "confidence": 0.7159,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1147,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "기초공사": {
+        "word": "기초공사",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193212",
+        "added_by": "system",
+        "confidence": 0.7159,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1147,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "첨부": {
+        "word": "첨부",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193216",
+        "added_by": "system",
+        "confidence": 0.7159,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1147,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      },
+      "내역": {
+        "word": "내역",
+        "category": "CONTRACT.PAYMENT_CERT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.193220",
+        "added_by": "system",
+        "confidence": 0.7159,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1147,
+          "pmi_score": 4.0041,
+          "specificity": 1.0
+        }
+      }
+    },
+    "CONTRACT.PERMIT": {
+      "인허가": {
+        "word": "인허가",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132652",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "건축허가": {
+        "word": "건축허가",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132655",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "사용승인": {
+        "word": "사용승인",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132659",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "착공신고": {
+        "word": "착공신고",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132662",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "허가서": {
+        "word": "허가서",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132666",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "심의": {
+        "word": "심의",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132670",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "신고": {
+        "word": "신고",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132673",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "승인": {
+        "word": "승인",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132677",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "허가조건": {
+        "word": "허가조건",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132680",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "이행각서": {
+        "word": "이행각서",
+        "category": "CONTRACT.PERMIT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132683",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "PM.SCHEDULE": {
+      "공정표": {
+        "word": "공정표",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132688",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공정계획": {
+        "word": "공정계획",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132692",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "마일스톤": {
+        "word": "마일스톤",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132695",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "바차트": {
+        "word": "바차트",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132698",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "네트워크공정": {
+        "word": "네트워크공정",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132702",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "선행작업": {
+        "word": "선행작업",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132706",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "후행작업": {
+        "word": "후행작업",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132709",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "크리티컬패스": {
+        "word": "크리티컬패스",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132713",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공기": {
+        "word": "공기",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132716",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "착공일": {
+        "word": "착공일",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132720",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "준공일": {
+        "word": "준공일",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132723",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "주요": {
+        "word": "주요",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194218",
+        "added_by": "system",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.3207,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "금주": {
+        "word": "금주",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194228",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "연계": {
+        "word": "연계",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194233",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "공종": {
+        "word": "공종",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194237",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "확인": {
+        "word": "확인",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194242",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "공정계획서": {
+        "word": "공정계획서",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194246",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "설치": {
+        "word": "설치",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194250",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "주간": {
+        "word": "주간",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194255",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "철근배근": {
+        "word": "철근배근",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194259",
+        "added_by": "system",
+        "confidence": 0.895,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2245,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "b1": {
+        "word": "b1",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194271",
+        "added_by": "system",
+        "confidence": 0.823,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1936,
+          "pmi_score": 3.6304,
+          "specificity": 0.913
+        }
+      },
+      "지상골조완료": {
+        "word": "지상골조완료",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194276",
+        "added_by": "system",
+        "confidence": 0.755,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0962,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "골조": {
+        "word": "골조",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194281",
+        "added_by": "system",
+        "confidence": 0.755,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0962,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "기초완료": {
+        "word": "기초완료",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194285",
+        "added_by": "system",
+        "confidence": 0.755,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0962,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "준공예정일": {
+        "word": "준공예정일",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194290",
+        "added_by": "system",
+        "confidence": 0.755,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0962,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      },
+      "내부마감": {
+        "word": "내부마감",
+        "category": "PM.SCHEDULE",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.194294",
+        "added_by": "system",
+        "confidence": 0.755,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.0962,
+          "pmi_score": 3.7617,
+          "specificity": 1.0
+        }
+      }
+    },
+    "PM.MEETING_MINUTES": {
+      "회의록": {
+        "word": "회의록",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132731",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "회의결과": {
+        "word": "회의결과",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132736",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공정회의": {
+        "word": "공정회의",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132740",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "현장회의": {
+        "word": "현장회의",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132743",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "참석자": {
+        "word": "참석자",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132747",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "안건": {
+        "word": "안건",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132751",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "결정사항": {
+        "word": "결정사항",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132754",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "후속조치": {
+        "word": "후속조치",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132758",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "협의사항": {
+        "word": "협의사항",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132761",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "일정": {
+        "word": "일정",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195108",
+        "added_by": "system",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.306,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "이행": {
+        "word": "이행",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195117",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "현장": {
+        "word": "현장",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195122",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "담당": {
+        "word": "담당",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195126",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "타워크레인": {
+        "word": "타워크레인",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195130",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "최대리": {
+        "word": "최대리",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195135",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "결과보고": {
+        "word": "결과보고",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195139",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "조율": {
+        "word": "조율",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195143",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "점검": {
+        "word": "점검",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195147",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "안전팀": {
+        "word": "안전팀",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195151",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "안전회의": {
+        "word": "안전회의",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195155",
+        "added_by": "system",
+        "confidence": 0.8367,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1632,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "보고": {
+        "word": "보고",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195159",
+        "added_by": "system",
+        "confidence": 0.8133,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1428,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "시공사": {
+        "word": "시공사",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195163",
+        "added_by": "system",
+        "confidence": 0.8133,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1428,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "일시": {
+        "word": "일시",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195167",
+        "added_by": "system",
+        "confidence": 0.8133,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1428,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      },
+      "감리단": {
+        "word": "감리단",
+        "category": "PM.MEETING_MINUTES",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195171",
+        "added_by": "system",
+        "confidence": 0.8133,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1428,
+          "pmi_score": 3.5703,
+          "specificity": 1.0
+        }
+      }
+    },
+    "QUALITY.INSPECTION": {
+      "검사보고서": {
+        "word": "검사보고서",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132766",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "검측보고서": {
+        "word": "검측보고서",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132770",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "품질검사": {
+        "word": "품질검사",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132773",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "현장검사": {
+        "word": "현장검사",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132776",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "합격": {
+        "word": "합격",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132780",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "불합격": {
+        "word": "불합격",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132783",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시험결과": {
+        "word": "시험결과",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132787",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "검사항목": {
+        "word": "검사항목",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132790",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "판정": {
+        "word": "판정",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132794",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "검측": {
+        "word": "검측",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132797",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "접합부": {
+        "word": "접합부",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195966",
+        "added_by": "system",
+        "confidence": 0.8289,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2305,
+          "pmi_score": 3.3246,
+          "specificity": 0.9032
+        }
+      },
+      "간격": {
+        "word": "간격",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195975",
+        "added_by": "system",
+        "confidence": 0.8219,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2634,
+          "pmi_score": 3.186,
+          "specificity": 0.8205
+        }
+      },
+      "재검측": {
+        "word": "재검측",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195979",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "매립": {
+        "word": "매립",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195983",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "배근": {
+        "word": "배근",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.195995",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "거푸집": {
+        "word": "거푸집",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196001",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "보정사항": {
+        "word": "보정사항",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196005",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "피복": {
+        "word": "피복",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196009",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "조정": {
+        "word": "조정",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196013",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "인서트": {
+        "word": "인서트",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196017",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "일부": {
+        "word": "일부",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196021",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "검사일": {
+        "word": "검사일",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196025",
+        "added_by": "system",
+        "confidence": 0.7976,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1527,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "시트": {
+        "word": "시트",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196029",
+        "added_by": "system",
+        "confidence": 0.7791,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1336,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "판정결과": {
+        "word": "판정결과",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196033",
+        "added_by": "system",
+        "confidence": 0.7791,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1336,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      },
+      "추가": {
+        "word": "추가",
+        "category": "QUALITY.INSPECTION",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196037",
+        "added_by": "system",
+        "confidence": 0.7791,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1336,
+          "pmi_score": 3.4714,
+          "specificity": 1.0
+        }
+      }
+    },
+    "QUALITY.TEST_REPORT": {
+      "시험성적서": {
+        "word": "시험성적서",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132801",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시험보고서": {
+        "word": "시험보고서",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132826",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "재료시험": {
+        "word": "재료시험",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132832",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "강도시험": {
+        "word": "강도시험",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132835",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "압축강도": {
+        "word": "압축강도",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132839",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "인장강도": {
+        "word": "인장강도",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132843",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "슬럼프": {
+        "word": "슬럼프",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132847",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공기량": {
+        "word": "공기량",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132858",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "배합": {
+        "word": "배합",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132861",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "양생": {
+        "word": "양생",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132865",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "기준": {
+        "word": "기준",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196709",
+        "added_by": "system",
+        "confidence": 0.8677,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.4011,
+          "pmi_score": 3.4922,
+          "specificity": 0.7059
+        }
+      },
+      "sd": {
+        "word": "sd",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196718",
+        "added_by": "system",
+        "confidence": 0.8216,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1967,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "재료": {
+        "word": "재료",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196722",
+        "added_by": "system",
+        "confidence": 0.8216,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1967,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "시험규격": {
+        "word": "시험규격",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196726",
+        "added_by": "system",
+        "confidence": 0.8216,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1967,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "연신율": {
+        "word": "연신율",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196730",
+        "added_by": "system",
+        "confidence": 0.8216,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1967,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "항복강도": {
+        "word": "항복강도",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196734",
+        "added_by": "system",
+        "confidence": 0.8216,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1967,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "배합번호": {
+        "word": "배합번호",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196739",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "측정값": {
+        "word": "측정값",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196743",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "시험일": {
+        "word": "시험일",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196747",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "대비": {
+        "word": "대비",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196751",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "재령": {
+        "word": "재령",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196755",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "평균": {
+        "word": "평균",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196759",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "x150": {
+        "word": "x150",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196763",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "공시체": {
+        "word": "공시체",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196767",
+        "added_by": "system",
+        "confidence": 0.7644,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1311,
+          "pmi_score": 3.9947,
+          "specificity": 1.0
+        }
+      },
+      "ks": {
+        "word": "ks",
+        "category": "QUALITY.TEST_REPORT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.196771",
+        "added_by": "system",
+        "confidence": 0.7547,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1696,
+          "pmi_score": 3.8427,
+          "specificity": 0.9
+        }
+      }
+    },
+    "QUALITY.NCR": {
+      "부적합보고": {
+        "word": "부적합보고",
+        "category": "QUALITY.NCR",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132869",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "NCR": {
+        "word": "NCR",
+        "category": "QUALITY.NCR",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132873",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시정조치": {
+        "word": "시정조치",
+        "category": "QUALITY.NCR",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132876",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "부적합사항": {
+        "word": "부적합사항",
+        "category": "QUALITY.NCR",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132880",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시정": {
+        "word": "시정",
+        "category": "QUALITY.NCR",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132883",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "예방조치": {
+        "word": "예방조치",
+        "category": "QUALITY.NCR",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132887",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "원인분석": {
+        "word": "원인분석",
+        "category": "QUALITY.NCR",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132890",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "재발방지": {
+        "word": "재발방지",
+        "category": "QUALITY.NCR",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132893",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "CAPA": {
+        "word": "CAPA",
+        "category": "QUALITY.NCR",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132897",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "SAFETY.SAFETY_PLAN": {
+      "안전관리계획": {
+        "word": "안전관리계획",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132901",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "안전보건": {
+        "word": "안전보건",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132904",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "유해위험방지계획": {
+        "word": "유해위험방지계획",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132911",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "안전교육": {
+        "word": "안전교육",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132915",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "보호구": {
+        "word": "보호구",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132918",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "위험작업": {
+        "word": "위험작업",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132922",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "안전점검": {
+        "word": "안전점검",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132925",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "안전수칙": {
+        "word": "안전수칙",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132928",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "안전관리": {
+        "word": "안전관리",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197674",
+        "added_by": "system",
+        "confidence": 0.9604,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.2729,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "건설기계": {
+        "word": "건설기계",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197683",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "관리비": {
+        "word": "관리비",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197687",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "환기": {
+        "word": "환기",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197692",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "유해위험방지계획서": {
+        "word": "유해위험방지계획서",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197696",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "사용계획": {
+        "word": "사용계획",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197700",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "가스측정": {
+        "word": "가스측정",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197704",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "추락방지": {
+        "word": "추락방지",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197708",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "밀폐공간": {
+        "word": "밀폐공간",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197712",
+        "added_by": "system",
+        "confidence": 0.8529,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1784,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "조직도": {
+        "word": "조직도",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197716",
+        "added_by": "system",
+        "confidence": 0.8052,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1365,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "연락체계를": {
+        "word": "연락체계를",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197720",
+        "added_by": "system",
+        "confidence": 0.8052,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1365,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "책을": {
+        "word": "책을",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197724",
+        "added_by": "system",
+        "confidence": 0.8052,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1365,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "비상시": {
+        "word": "비상시",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197728",
+        "added_by": "system",
+        "confidence": 0.8052,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1365,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "지급기준": {
+        "word": "지급기준",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197732",
+        "added_by": "system",
+        "confidence": 0.8052,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1365,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      },
+      "계획서": {
+        "word": "계획서",
+        "category": "SAFETY.SAFETY_PLAN",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.197737",
+        "added_by": "system",
+        "confidence": 0.8052,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1365,
+          "pmi_score": 3.6566,
+          "specificity": 1.0
+        }
+      }
+    },
+    "SAFETY.RISK_ASSESS": {
+      "위험성평가": {
+        "word": "위험성평가",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132932",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "위험요인": {
+        "word": "위험요인",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132936",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "위험도": {
+        "word": "위험도",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132939",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "리스크평가": {
+        "word": "리스크평가",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132943",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "빈도": {
+        "word": "빈도",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132946",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "강도": {
+        "word": "강도",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132950",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "위험등급": {
+        "word": "위험등급",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132956",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "감소대책": {
+        "word": "감소대책",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132960",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "잔류위험": {
+        "word": "잔류위험",
+        "category": "SAFETY.RISK_ASSESS",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132963",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "SAFETY.INCIDENT": {
+      "재해보고": {
+        "word": "재해보고",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132967",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "사고보고": {
+        "word": "사고보고",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132971",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "재해발생": {
+        "word": "재해발생",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132974",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "산업재해": {
+        "word": "산업재해",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132978",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "사고경위": {
+        "word": "사고경위",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132981",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "피해현황": {
+        "word": "피해현황",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132985",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "원인분석": {
+        "word": "원인분석",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132988",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "재발방지": {
+        "word": "재발방지",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132992",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "사망": {
+        "word": "사망",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132995",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "부상": {
+        "word": "부상",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.132998",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "미배치": {
+        "word": "미배치",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198566",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "씨가": {
+        "word": "씨가",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198575",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "경상": {
+        "word": "경상",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198580",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "재해보고서": {
+        "word": "재해보고서",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198584",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "좌측": {
+        "word": "좌측",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198588",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "작업자": {
+        "word": "작업자",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198592",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "미이행": {
+        "word": "미이행",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198596",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "발생일시": {
+        "word": "발생일시",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198600",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "안전담당자": {
+        "word": "안전담당자",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198604",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "비계": {
+        "word": "비계",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198608",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "발목": {
+        "word": "발목",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198612",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "골절": {
+        "word": "골절",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198616",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "추락": {
+        "word": "추락",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198621",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "높이에서": {
+        "word": "높이에서",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198625",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      },
+      "착용": {
+        "word": "착용",
+        "category": "SAFETY.INCIDENT",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.198629",
+        "added_by": "system",
+        "confidence": 0.8788,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1872,
+          "pmi_score": 3.0327,
+          "specificity": 1.0
+        }
+      }
+    },
+    "MATERIAL_COST.BOQ": {
+      "내역서": {
+        "word": "내역서",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133002",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "산출내역서": {
+        "word": "산출내역서",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133006",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "물량산출": {
+        "word": "물량산출",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133009",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "수량산출": {
+        "word": "수량산출",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133013",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "단가": {
+        "word": "단가",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133016",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "금액": {
+        "word": "금액",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133023",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "규격": {
+        "word": "규격",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133026",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "단위": {
+        "word": "단위",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133030",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "물량": {
+        "word": "물량",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133033",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "공종별": {
+        "word": "공종별",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133036",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "천원": {
+        "word": "천원",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199160",
+        "added_by": "system",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.7472,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "레미콘": {
+        "word": "레미콘",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199168",
+        "added_by": "system",
+        "confidence": 0.7375,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1868,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "시세": {
+        "word": "시세",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199173",
+        "added_by": "system",
+        "confidence": 0.7375,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1868,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "단가는": {
+        "word": "단가는",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199177",
+        "added_by": "system",
+        "confidence": 0.7375,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1868,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "근거": {
+        "word": "근거",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199182",
+        "added_by": "system",
+        "confidence": 0.7083,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1245,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "구조도면": {
+        "word": "구조도면",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199201",
+        "added_by": "system",
+        "confidence": 0.7083,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1245,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "s-101": {
+        "word": "s-101",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199206",
+        "added_by": "system",
+        "confidence": 0.7083,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1245,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "터파기": {
+        "word": "터파기",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199210",
+        "added_by": "system",
+        "confidence": 0.7083,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1245,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "잔토처리": {
+        "word": "잔토처리",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199215",
+        "added_by": "system",
+        "confidence": 0.7083,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1245,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      },
+      "s-105": {
+        "word": "s-105",
+        "category": "MATERIAL_COST.BOQ",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199219",
+        "added_by": "system",
+        "confidence": 0.7083,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1245,
+          "pmi_score": 4.2615,
+          "specificity": 1.0
+        }
+      }
+    },
+    "MATERIAL_COST.EXEC_BUDGET": {
+      "실행예산": {
+        "word": "실행예산",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133040",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "실행내역": {
+        "word": "실행내역",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133044",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "예산서": {
+        "word": "예산서",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133050",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "원가계획": {
+        "word": "원가계획",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133054",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "재료비": {
+        "word": "재료비",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133058",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "노무비": {
+        "word": "노무비",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133061",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "경비": {
+        "word": "경비",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133065",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "이윤": {
+        "word": "이윤",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133068",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "일반관리비": {
+        "word": "일반관리비",
+        "category": "MATERIAL_COST.EXEC_BUDGET",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133072",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    },
+    "COMPLETION.ASBUILT_DWG": {
+      "준공도면": {
+        "word": "준공도면",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133075",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "AS-BUILT": {
+        "word": "AS-BUILT",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133079",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "준공도": {
+        "word": "준공도",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133083",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "최종도면": {
+        "word": "최종도면",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133086",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "준공": {
+        "word": "준공",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133090",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "시공완료": {
+        "word": "시공완료",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133093",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "실측": {
+        "word": "실측",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133096",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "현황도": {
+        "word": "현황도",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133100",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "dco": {
+        "word": "dco",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199923",
+        "added_by": "system",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.5964,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "as": {
+        "word": "as",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199932",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "built": {
+        "word": "built",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199937",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "반영한": {
+        "word": "반영한",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199941",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "최종도면입니다": {
+        "word": "최종도면입니다",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199945",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "기입": {
+        "word": "기입",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199949",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "상태를": {
+        "word": "상태를",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199953",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "변경사항": {
+        "word": "변경사항",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199957",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "마킹": {
+        "word": "마킹",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199961",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      },
+      "클라우드": {
+        "word": "클라우드",
+        "category": "COMPLETION.ASBUILT_DWG",
+        "keyword_type": "auto_expanded",
+        "weight": 1.0,
+        "source": "auto_combined",
+        "added_at": "2026-03-12T16:38:47.199965",
+        "added_by": "system",
+        "confidence": 0.7667,
+        "status": "active",
+        "stats": {
+          "tfidf_score": 0.1988,
+          "pmi_score": 3.5473,
+          "specificity": 1.0
+        }
+      }
+    },
+    "COMPLETION.OM_MANUAL": {
+      "유지보수매뉴얼": {
+        "word": "유지보수매뉴얼",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133104",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "유지관리": {
+        "word": "유지관리",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133107",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "O&M": {
+        "word": "O&M",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133111",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "운영매뉴얼": {
+        "word": "운영매뉴얼",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "primary",
+        "weight": 3.0,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133114",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "점검주기": {
+        "word": "점검주기",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133118",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "교체주기": {
+        "word": "교체주기",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133121",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "관리방법": {
+        "word": "관리방법",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133127",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      },
+      "비상연락": {
+        "word": "비상연락",
+        "category": "COMPLETION.OM_MANUAL",
+        "keyword_type": "secondary",
+        "weight": 1.5,
+        "source": "manual_initial",
+        "added_at": "2026-03-12T16:38:47.133131",
+        "added_by": "domain_expert",
+        "confidence": 1.0,
+        "status": "active",
+        "stats": {}
+      }
+    }
+  },
+  "expansion_history": [
+    {
+      "timestamp": "2026-03-12T16:38:47.200139",
+      "auto_approved_count": 168,
+      "review_count": 27,
+      "skipped_count": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Models (too large for git - train locally)
+keyword_expansion_system/models/transformer_model/
+keyword_expansion_system/models/transformer_model_v2/
+keyword_expansion_system/models/transformer_tuned/
+keyword_expansion_system/models/sklearn_model/
+keyword_expansion_system/models/*.pkl
+keyword_expansion_system/models/*.json
+keyword_expansion_system/models/v*/
+
+# Offline install wheels (download locally)
+keyword_expansion_system/offline_install/wheels/
+keyword_expansion_system/offline_install/wheels_torch/
+keyword_expansion_system/offline_install/model_koelectra/
+keyword_expansion_system/offline_install/apt_debs/
+keyword_expansion_system/offline_install/dist/
+keyword_expansion_system/offline_install/_staging*/
+
+# Data files (generated or user data)
+keyword_expansion_system/data/*.parquet
+keyword_expansion_system/data/*.jsonl
+keyword_expansion_system/data/sample_tika*.csv
+
+# Training scripts (session-specific)
+step*.py
+tuning_step*.py
+run_full_training.py
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+nohup.out

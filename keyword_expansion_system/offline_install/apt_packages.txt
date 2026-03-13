@@ -1,0 +1,25 @@
+# =====================================================
+# Ubuntu 22.04 시스템 패키지 (air-gap 설치용)
+# =====================================================
+# apt-get download 명령으로 .deb 파일을 다운로드합니다.
+#
+# Ubuntu 22.04에는 Python 3.10이 기본 포함되어 있지만,
+# pip/venv/dev는 별도 설치가 필요할 수 있습니다.
+# =====================================================
+
+# [필수] Python 관련
+python3-pip
+python3-venv
+python3-dev
+python3-setuptools
+python3-wheel
+
+# [필수] 빌드/런타임
+build-essential
+libgomp1          # OpenMP (scikit-learn, numpy 병렬처리)
+libopenblas-dev   # BLAS (numpy/scipy 성능)
+
+# [선택] 유용한 도구
+curl
+unzip
+tar

@@ -1,0 +1,17 @@
+# =====================================================
+# 건설 문서 분류 시스템 - Core Dependencies
+# Python 3.10 / Ubuntu 22.04 / CPU-only
+# =====================================================
+# Package 1: core (sklearn + data processing)
+# =====================================================
+
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+pandas==2.3.3
+pyarrow==23.0.1
+joblib==1.5.3
+threadpoolctl==3.6.0
+
+# CSV/encoding support
+charset-normalizer==3.4.4
